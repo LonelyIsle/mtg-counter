@@ -45,6 +45,26 @@
 			path = "MTG CounterUITests";
 			sourceTree = "<group>";
 		};
+		BE455CF62F0B34F1001BF21C /* Store */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Store;
+			sourceTree = "<group>";
+		};
+		BE455CF82F0B3507001BF21C /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BE455CF92F0B3525001BF21C /* Components */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BE455CFB2F0B3591001BF21C /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,10 +95,14 @@
 		BE455CB22F0B3351001BF21C = {
 			isa = PBXGroup;
 			children = (
+				BE455CF92F0B3525001BF21C /* Components */,
 				BE455CBD2F0B3351001BF21C /* MTG Counter */,
 				BE455CCB2F0B3353001BF21C /* MTG CounterTests */,
 				BE455CD52F0B3353001BF21C /* MTG CounterUITests */,
 				BE455CBC2F0B3351001BF21C /* Products */,
+				BE455CF62F0B34F1001BF21C /* Store */,
+				BE455CF82F0B3507001BF21C /* Views */,
+				BE455CFB2F0B3591001BF21C /* Models */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +133,10 @@
 			);
 			fileSystemSynchronizedGroups = (
 				BE455CBD2F0B3351001BF21C /* MTG Counter */,
+				BE455CF62F0B34F1001BF21C /* Store */,
+				BE455CF82F0B3507001BF21C /* Views */,
+				BE455CF92F0B3525001BF21C /* Components */,
+				BE455CFB2F0B3591001BF21C /* Models */,
 			);
 			name = "MTG Counter";
 			packageProductDependencies = (
@@ -418,13 +446,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Debug;
@@ -462,13 +491,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;

@@ -1,17 +1,14 @@
-//
-//  MTG_CounterApp.swift
-//  MTG Counter
-//
-//  Created by William Stewart on 1/4/26.
-//
-
 import SwiftUI
 
 @main
-struct MTG_CounterApp: App {
+struct MTGCounterApp: App {
+    @StateObject private var store = GameStore()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GameView()
+                .environmentObject(store)
+                .onAppear { store.load() }
         }
     }
 }
